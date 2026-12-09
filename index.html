@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>非名冊駕駛人保障簡表</title>
+<meta name="claude:search" content="手機用的汽車保險保障簡表，大字、少字。分成撞到別人、自己的車、駕駛受傷三段，撞到別人依強制險、責任險、超額的理賠順序往下排，駕駛受傷分成自撞與車碰車兩種，最後是注意事項和出事時要打的電話。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE 給長輩看的手機小卡：大字、一眼看懂、照順序往下滑
+   IDEA 放在車上置物箱的保險小卡
+   PICTURE 三段（撞到別人、自己的車、駕駛受傷），每段一串區塊，大數字就是主角
+   COLOUR 白底、墨黑；強制險橘、其他保險藍、找對方紫、小項灰、沒保紅
+   TYPE Noto Sans TC 粗體
+   LAYOUT 單欄，最寬 520px 置中 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#555c62,#a5b4bb);--line:light-dark(#d3e1e8,#24414e);--ok:light-dark(#2e6f8e,#7cc0de);--okbg:light-dark(#eaf2f6,#15303c);--qz:light-dark(#b85200,#ffa154);--qzbg:light-dark(#fdf1e6,#2e2015);--oth:light-dark(#6a3d9a,#c3a3ea);--obg:light-dark(#f1ebf8,#271d35);--gr:light-dark(#f2f3f4,#1d262b);--grh:light-dark(#d6dde1,#2c3d46);--no:light-dark(#d10f08,#ff6a60);--tag:light-dark(#8a5a00,#f0c65a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:500 19px/1.5 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+main{max-width:520px;margin:0 auto;padding:20px 16px 36px}
+h1{font-size:30px;line-height:1.25;font-weight:900;margin:0 0 6px}
+.lead{font-size:19px;margin:0 0 14px}
+.lead b{color:var(--no)}
+.nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 8px}
+.nav a{display:block;text-align:center;padding:10px 4px;border-radius:12px;background:var(--gr);color:var(--ink);text-decoration:none;font-weight:700;font-size:17px;line-height:1.3}
+.nav a b{display:block;font-size:22px;font-weight:900;color:var(--ok)}
+.sec{font-size:26px;font-weight:900;margin:30px 0 12px;padding-top:12px;border-top:3px solid var(--ink);display:flex;gap:10px;align-items:baseline}
+.sec span{color:var(--ok)}
+.blk{border-radius:14px;overflow:hidden;margin:0 0 12px;background:var(--okbg)}
+.blk header{background:var(--ok);color:var(--bg);padding:10px 16px}
+.blk h3{font-size:22px;font-weight:900;margin:0;line-height:1.3}
+.blk header p{margin:0;font-size:16px;opacity:.92}
+.qz{background:var(--qzbg)}
+.qz header{background:var(--qz)}
+.qz .rw b{color:var(--qz)}
+.minor{background:var(--gr)}
+.minor header{background:var(--grh);color:var(--ink)}
+.minor h3{font-size:18px}
+.minor .rw b{color:var(--ink);font-size:19px}
+.minor .rw>span{font-weight:500;font-size:17px}
+.rw{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:12px;padding:10px 16px;border-top:1px solid var(--line)}
+header+.rw{border-top:0}
+.rw>span{font-size:19px;font-weight:700}
+.rw small,.tile small,.who small{display:block;font-size:15px;font-weight:500;color:var(--mute);line-height:1.45}
+.rw b{font-size:23px;font-weight:900;color:var(--ok);white-space:nowrap;text-align:right}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;padding:12px}
+.tile{background:var(--bg);border:3px solid var(--ok);border-radius:12px;padding:12px}
+.tile>span{display:block;font-size:20px;font-weight:900}
+.tile b{display:block;font-size:34px;font-weight:900;color:var(--ok);line-height:1.15;margin:4px 0}
+.note{margin:0;padding:10px 16px;font-size:16px;background:light-dark(#dbe8ee,#1c3a47)}
+.minor .note{background:light-dark(#e6e9eb,#24323a)}
+.arrow{text-align:center;font-size:17px;font-weight:700;color:var(--mute);margin:-2px 0 10px}
+.cq{color:var(--qz);font-weight:900}
+em{font-style:normal;font-size:13px;font-weight:700;border:2px solid currentColor;border-radius:6px;padding:0 5px;margin-left:6px;color:var(--tag);white-space:nowrap;vertical-align:2px}
+.def{background:var(--gr);border-radius:14px;padding:12px 16px;margin:0 0 12px;font-size:17px}
+.def p{margin:0 0 6px}
+.def p:last-child{margin:0}
+.case{border:3px solid var(--ink);border-radius:14px;padding:14px;margin:0 0 12px}
+.case h3{font-size:21px;font-weight:900;margin:0 0 2px}
+.case>small{display:block;font-size:15px;color:var(--mute);margin-bottom:4px}
+.who{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border-radius:12px;margin-top:8px}
+.who .rw{padding:4px 0;border-color:light-dark(#d9dde0,#2c3d46)}
+.who .rw:first-child{border-top:0}
+.self{background:var(--okbg)}
+.oth{background:var(--obg)}
+.oth .rw b{color:var(--oth)}
+.nope{background:var(--gr)}
+.nope .rw>span,.nope .rw s{color:var(--mute);font-size:18px}
+.k{display:inline-block;font-size:15px;font-weight:700;padding:3px 6px;border-radius:8px;text-align:center;white-space:nowrap}
+.ks{background:var(--ok);color:var(--bg)}
+.ko{background:var(--oth);color:var(--bg)}
+.kn{background:var(--grh);color:var(--ink)}
+.x{color:var(--no);font-size:21px;font-weight:900}
+.warn{font-size:19px;border:3px solid var(--no);border-radius:14px;padding:10px 16px 10px 36px;margin:0 0 12px}
+.warn li{margin:6px 0}
+.warn b{color:var(--no)}
+.call{background:var(--ink);color:var(--bg);border-radius:14px;padding:16px}
+.call p{margin:0;font-size:18px}
+.call b{display:block;font-size:30px;font-weight:900;letter-spacing:.02em}
+.foot{font-size:15px;color:var(--mute);margin-top:16px}
+</style>
+</head>
+<body>
+<main>
+<h1>非名冊駕駛人的保障</h1>
+<p class="lead">年紀無法列入名冊，只影響<b>駕駛受傷</b>；其他照常理賠。</p>
+<nav class="nav"><a href="#s1"><b>1</b>撞到別人</a><a href="#s2"><b>2</b>自己的車</a><a href="#s3"><b>3</b>駕駛受傷</a></nav>
+
+<h2 class="sec" id="s1"><span>1</span>撞到別人：照順序賠</h2>
+<section class="blk qz"><header><h3>① 先賠：強制險</h3><p>只賠人（車外的人、車上乘客），不管誰的錯</p></header>
+<div class="rw"><span>醫療<em>實支實付</em><small>每人</small></span><b>最多 20 萬</b></div>
+<div class="rw"><span>失能<small>每人，看等級</small></span><b>8～300 萬</b></div>
+<div class="rw"><span>死亡<small>每人</small></span><b>300 萬</b></div>
+</section>
+<p class="arrow">↓ 不夠，或撞壞東西</p>
+<section class="blk"><header><h3>② 再賠：第三人責任險</h3><p>看駕駛責任多少，在額度內賠</p></header>
+<div class="tiles">
+<div class="tile"><span>撞傷別人</span><b>最多 300 萬</b><small>每人，<span class="cq">強制險</span>以外的部分</small></div>
+<div class="tile"><span>撞壞別人的車、東西</span><b>最多 30 萬</b><small>每次</small></div>
+</div>
+</section>
+<p class="arrow">↓ 還不夠</p>
+<section class="blk"><header><h3>③ 最後：再加</h3><p>上面用完才用</p></header>
+<div class="rw"><span>對方失能<small>每人</small></span><b>再加 600 萬</b></div>
+<div class="rw"><span>超額<small>每次，撞人、撞東西合用</small></span><b>再加 2,000 萬</b></div>
+</section>
+<section class="blk minor"><header><h3>小項</h3></header>
+<div class="rw"><span>車上乘客受傷<small>每人，<span class="cq">強制險</span>以外的部分</small></span><b>最多 200 萬</b></div>
+<div class="rw"><span>律師費（刑事）<small>例：撞傷人被告「過失傷害」、撞死人被告「過失致死」</small></span><b>最多 10 萬</b></div>
+<p class="note">對方要求賠錢（民事），由 ② 責任險處理。</p>
+</section>
+
+<h2 class="sec" id="s2"><span>2</span>自己的車</h2>
+<section class="blk"><header><h3>車體險</h3><p>自己這台車壞了，不管誰的錯都賠</p></header>
+<div class="tiles"><div class="tile"><span>修車</span><b>最多 45.7 萬</b><small>不用自付；富邦賠完不會向駕駛討錢</small></div></div>
+<div class="rw"><span>整台報廢</span><b>不扣折舊</b></div>
+<div class="rw"><span>代車費<small>每天 3,000 元；限撞到別台車</small></span><b>最多 1.5 萬</b></div>
+<p class="note">撞到別台車、對方有錯：可以用車體險先修，富邦再向對方要；也可以直接向對方要。出險會不會影響保費，先問富邦。</p>
+</section>
+<section class="blk"><header><h3>竊盜險・道路救援</h3></header>
+<div class="rw"><span>車被偷<small>自己付 10%；整台被偷不扣折舊</small></span><b>最多 45.7 萬</b></div>
+<div class="rw"><span>拖吊</span><b>100 公里內免費</b></div>
+<div class="rw"><span>救援費用<small>每次</small></span><b>最多 10 萬</b></div>
+</section>
+
+<h2 class="sec" id="s3"><span>3</span>駕駛受傷</h2>
+<div class="def">
+<p><span class="k ks">找自己</span>＝向富邦申請　<span class="k ko">找對方</span>＝向另一台車的保險申請</p>
+<p><em style="margin:0">實支實付</em>＝看病收據多少賠多少，到上限為止</p>
+</div>
+<section class="case"><h3>Ａ 自撞</h3><small>只有自己這台車：自摔，撞到樹、電線桿、護欄、行人、腳踏車</small>
+<div class="who self"><span class="k ks">找自己</span><div>
+<div class="rw"><span>醫療<em>實支實付</em></span><b>最多 20 萬</b></div>
+<div class="rw"><span>失能或死亡</span><b>最高 200 萬</b></div>
+<small>強制險附約，不用名冊</small></div></div>
+</section>
+<section class="case"><h3>Ｂ 車碰車</h3><small>有別台汽車或機車牽涉：相撞，或為了閃避別台車而出事（不一定要碰到）</small>
+<div class="who oth"><span class="k ko">找對方</span><div>
+<div class="rw"><span>醫療<em>實支實付</em></span><b>最多 20 萬</b></div>
+<div class="rw"><span>失能<small>看等級</small></span><b>8～300 萬</b></div>
+<div class="rw"><span>死亡</span><b>300 萬</b></div>
+<small>對方車的<span class="cq">強制險</span>，不管誰的錯都賠。對方逃逸或沒保險，改向「強制險特別補償基金」申請。</small></div></div>
+<div class="who nope"><span class="k kn">找自己</span><div>
+<span class="x">不賠</span>
+<div class="rw"><span>醫療<em>實支實付</em></span><s>10 萬</s></div>
+<div class="rw"><span>失能或死亡</span><s>100 萬</s></div>
+<small>這兩筆要列名冊才有</small></div></div>
+</section>
+
+<h2 class="sec"><span>!</span>要注意</h2>
+<ul class="warn">
+<li>撞到<b>家人</b>、撞壞<b>家裡的東西</b>：責任險不賠</li>
+<li>賠多少，看駕駛錯幾成</li>
+<li>出事<b>不要私下講賠多少錢</b>，先打富邦</li>
+<li>喝酒後不要開車，出事不賠</li>
+</ul>
+<div class="call"><p>出事先報警 110、有人受傷打 119，再打富邦：</p><b>0800-009-888</b></div>
+<p class="foot">富邦產汽車保險，115/12/09 整理。<br>本頁為個人整理，非富邦產物官方文件；實際理賠以保單條款及保險公司認定為準。</p>
+</main>
+</body>
+</html>
